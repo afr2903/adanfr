@@ -1,5 +1,34 @@
 export const projects = [
   {
+    id: "pi1",
+    title: "π₁ · Expanding the Horizon of Physical Autonomy",
+    category: "Research",
+    image: "/images/projects/pi1-horizon.jpg",
+    projectInfo: [
+      "π₁ is Physical Intelligence’s action-native foundation model for general-purpose robotics, trained jointly on vision, language, video, and robot actions to carry out complex, long-horizon physical tasks.",
+      "In the release, π₁ handles multi-step work across unfamiliar kitchens, bedrooms, and workbenches: unpacking groceries, cooking a roasted vegetable dish, folding and putting away laundry, packing hardware kits, and assembling wire harnesses.",
+      "I worked on robot reliability for π₁, studying how hardware and software affect policy performance, and presented the wire harness assembly demonstration in the launch film.",
+    ],
+    client: "Physical Intelligence",
+    technologies: "Robot learning, Robot reliability, Hardware and software integration, Evaluation",
+    industry: "Robotics",
+    date: "December 2026",
+    details: {
+      images: [
+        "/images/projects/pi1-horizon.jpg",
+        "/images/projects/pi1-wiring.jpg",
+        "/images/projects/pi1-laundry.jpg",
+        "/images/projects/pi1-groceries.jpg",
+        "/images/projects/pi1-oven.jpg",
+      ],
+    },
+    urls: [
+      { icon: "fa-solid fa-link", name: "Release and demonstrations", link: "https://www.pi.website/blog/pi1" },
+      { icon: "fa-solid fa-file", name: "Technical report", link: "https://www.pi.website/download/pi1.pdf" },
+      { icon: "fa-brands fa-youtube", name: "Launch film", link: "https://www.youtube.com/watch?v=4-RioE5w_tM" },
+    ],
+  },
+  {
     id: "frida-cortex",
     title: "Taming the LLM: Reliable Task Planning for Robotics using Parsing and Grounding",
     category: "Research",
@@ -110,7 +139,7 @@ export const projects = [
     category: "Competitions",
     image: "/images/projects/neuro-adaptive-room-neural-network.png",
     projectInfo: [
-      "Team project for the Longetivy, AI and Cognitive Research Hackathon at MIT Media Lab: we ideated a proposal to create a meeting room capable of sensing the collective consciousness with only computer vision and machine learning models.",
+      "Team project for the Longevity, AI and Cognitive Research Hackathon at MIT Media Lab: we ideated a proposal to create a meeting room capable of sensing the collective consciousness with only computer vision and machine learning models.",
       "Given the users desired purpose (focus, creative, etc.) it would control environmental parameters such as lighting, projections, scent, and sound.",
       "We received the Rising Star Award in the hackathon.",
     ],
@@ -162,7 +191,7 @@ export const projects = [
       "● Human-Robot Interaction: Fine-tuning of a local LLM model to transform voice commands into robot actions. Implementation speech-to-text and embeddings transformers.",
     ],
     client: "Tecnológico de Monterrey, RoBorregos",
-    technologies: "ROS, ROS2, Docker, C++, Python, OpenAI, Llama, PyTorch, MoveIt, PyTorch",
+    technologies: "ROS, ROS2, Docker, C++, Python, OpenAI, Llama, PyTorch, MoveIt",
     industry: "Service Robotics",
     date: "February 2024 - July 2024",
     details: {
@@ -213,7 +242,7 @@ export const projects = [
       "Collaborative robotics challenge. Assembly of a production line with collaborative robots, PLCs, HMIs, sensors and actuators, also simulated in Tecnomatix.",
       "Led the programming and automation area of the project, implementing Software Engineering practices, documentation, Agile project management and innovative AI and data analysis features in the scope of Industry 5.0.",
     ],
-    client: "Massachusetts Institute of Technology, Tecnologico de Monterrey",
+    client: "Massachusetts Institute of Technology, Tecnológico de Monterrey",
     technologies: "Python, Unity, SolidWorks, OpenAI, TiaPortal, SCRUM, Git",
     industry: "Industry 5.0",
     date: "February 2024 - May 2024",

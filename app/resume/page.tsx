@@ -1,6 +1,14 @@
+import type { Metadata } from "next"
 import ExperienceSection from "@/components/experience-section"
 import EducationSection from "@/components/education-section"
 import SkillsSection from "@/components/skills-section"
+
+export const metadata: Metadata = {
+  title: "Experience & Résumé",
+  description:
+    "Experience, education, and résumé of Adán Flores Ramírez: Member of Technical Staff at Physical Intelligence (π), Dialogus (YC S26), Pefai, MIT, Google, and RoBorregos.",
+  alternates: { canonical: "/resume" },
+}
 
 export default function ResumePage() {
   return (

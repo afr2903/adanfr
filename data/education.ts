@@ -48,7 +48,7 @@ export const education = [
     institution: "Tecnológico de Monterrey (ITESM)",
     degree: "Bicultural High School",
     period: "Aug. 2018 - May 2021",
-    gpa: "93/10. Leadership 'Borrego de Oro'",
+    gpa: "93/100. Leadership 'Borrego de Oro'",
     location: "San Luis Potosi, Mexico",
     images: ["/images/experiences/tec-prepa-1.jpg"],
     description: [

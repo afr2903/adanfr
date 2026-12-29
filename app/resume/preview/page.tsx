@@ -24,7 +24,7 @@ export default function ResumePreviewPage() {
   const resume = useMemo(() => {
     if (!json) return null
     try {
-      return JSON.parse(json) as { name?: string; email?: string; phone?: string; sections?: ResumeSection[] }
+      return JSON.parse(json) as { name?: string; linkedin?: string; sections?: ResumeSection[] }
     } catch (e: any) {
       setError("Invalid JSON draft")
       return null
@@ -70,7 +70,7 @@ export default function ResumePreviewPage() {
           <header className="border-b border-gray-200 pb-2">
             <h1 className="text-2xl font-bold">{resume?.name ?? "Your Name"}</h1>
             <p className="text-sm text-gray-600">
-              {resume?.email ?? "email@example.com"} • {resume?.phone ?? "+1 (555) 555-5555"}
+              {resume?.linkedin ?? "linkedin.com/in/adanfr"}
             </p>
           </header>
 

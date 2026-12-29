@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react"
 import Image from "next/image"
-import { Menu, X, FileText, Linkedin, Github, MessageCircle, GraduationCap } from "lucide-react"
+import { Menu, X, FileText, Linkedin, Github, Twitter, GraduationCap } from "lucide-react"
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false)
@@ -61,13 +61,13 @@ export default function Navbar() {
           className="flex items-center gap-2"
         >
           <div className="w-10 h-10 rounded-full overflow-hidden">
-            <Image src="/images/pf-grad-2.png" alt="Adán Flores" width={40} height={40} className="object-cover" />
+            <Image src="/images/headshot.jpg" alt="Adán Flores" width={40} height={40} className="object-cover" />
           </div>
           <span className="font-bold text-lg hidden sm:inline-block">Adán Flores</span>
         </a>
 
         {/* Desktop Navigation */}
-        <nav className="hidden md:flex items-center gap-8">
+        <nav className="hidden lg:flex items-center gap-8">
           <a
             href="#home"
             onClick={(e) => {
@@ -131,7 +131,7 @@ export default function Navbar() {
         </nav>
 
         {/* Social and Document Icons */}
-        <div className="hidden md:flex items-center gap-4">
+        <div className="hidden lg:flex items-center gap-4">
            <a
             href="https://www.linkedin.com/in/adanfr/"
             target="_blank"
@@ -151,13 +151,13 @@ export default function Navbar() {
             <Github size={20} />
           </a>
            <a
-            href="https://wa.me/14083121647"
+            href="https://x.com/adanfloresMX"
             target="_blank"
             rel="noopener noreferrer"
             className="text-white/70 hover:text-primary transition-colors"
-            aria-label="WhatsApp"
+            aria-label="X (Twitter)"
           >
-            <MessageCircle size={20} />
+            <Twitter size={20} />
           </a>
            <a
             href="/Adan_Flores_resume.pdf"
@@ -169,7 +169,7 @@ export default function Navbar() {
             <FileText size={20} />
           </a>
           <a
-            href="https://scholar.google.com/citations?user=lwm1mIEAAAAJ"
+            href="https://scholar.google.com/citations?user=XjUs1owAAAAJ&hl=en"
             target="_blank"
             rel="noopener noreferrer"
             className="text-white/70 hover:text-primary transition-colors"
@@ -181,7 +181,7 @@ export default function Navbar() {
 
         {/* Mobile Menu Button */}
         <button
-          className="md:hidden text-white/80 hover:text-white transition-colors"
+          className="lg:hidden text-white/80 hover:text-white transition-colors"
           onClick={() => setIsOpen(!isOpen)}
           aria-label="Toggle menu"
         >
@@ -191,7 +191,7 @@ export default function Navbar() {
 
       {/* Mobile Menu */}
       {isOpen && (
-        <div className="md:hidden absolute top-full left-0 right-0 bg-[#121212]/95 backdrop-blur-md border-t border-white/10 py-4">
+        <div className="lg:hidden absolute top-full left-0 right-0 bg-[#121212]/95 backdrop-blur-md border-t border-white/10 py-4">
           <nav className="container mx-auto px-4 flex flex-col gap-4">
             <a
               href="#home"
@@ -274,13 +274,13 @@ export default function Navbar() {
                 <Github size={20} />
               </a>
                <a
-                 href="https://wa.me/14083121647"
+                 href="https://x.com/adanfloresMX"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-white/70 hover:text-primary transition-colors"
-                aria-label="WhatsApp"
+                aria-label="X (Twitter)"
               >
-                <MessageCircle size={20} />
+                <Twitter size={20} />
               </a>
                <a
                  href="/Adan_Flores_resume.pdf"
@@ -292,7 +292,7 @@ export default function Navbar() {
                 <FileText size={20} />
               </a>
               <a
-                href="https://scholar.google.com/citations?user=lwm1mIEAAAAJ"
+                href="https://scholar.google.com/citations?user=XjUs1owAAAAJ&hl=en"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-white/70 hover:text-primary transition-colors"

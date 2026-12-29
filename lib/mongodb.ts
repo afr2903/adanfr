@@ -1,16 +1,14 @@
 import { MongoClient, Db } from 'mongodb'
 
 const uri = process.env.MONGODB_URI
-if (!uri) {
-  // Don't throw - allow app to work without MongoDB (analytics will be skipped)
-  console.warn('MONGODB_URI not set - analytics will be disabled')
-}
 const options = {}
 
 let client: MongoClient
-let clientPromise: Promise<MongoClient>
+let clientPromise: Promise<MongoClient> | undefined
 
-if (process.env.NODE_ENV === 'development') {
+if (!uri) {
+  console.warn('MONGODB_URI not set - analytics will be disabled')
+} else if (process.env.NODE_ENV === 'development') {
   // In development mode, use a global variable so that the value
   // is preserved across module reloads caused by HMR (Hot Module Replacement).
   let globalWithMongo = global as typeof globalThis & {
@@ -29,7 +27,7 @@ if (process.env.NODE_ENV === 'development') {
 }
 
 export async function getDb(): Promise<Db> {
-  if (!uri) {
+  if (!clientPromise) {
     throw new Error('MONGODB_URI not configured')
   }
   const client = await clientPromise

@@ -1,6 +1,6 @@
 "use client"
 
-import { Linkedin, Github, MessageCircle, ArrowUp } from "lucide-react"
+import { Linkedin, Github, Twitter, GraduationCap, ArrowUp } from "lucide-react"
 
 export default function Footer() {
   const scrollToTop = () => {
@@ -15,9 +15,9 @@ export default function Footer() {
       <div className="container mx-auto px-4">
         <div className="flex flex-col md:flex-row justify-between items-center">
           <div className="mb-6 md:mb-0">
-            <h3 className="text-xl font-bold mb-2">Adán Flores</h3>
+            <h3 className="text-xl font-bold mb-2">Adán Flores Ramírez</h3>
             <p className="text-gray-600 max-w-md">
-              Research Engineer specializing in human-computer interaction.
+              Engineering at Physical Intelligence (π).
             </p>
           </div>
 
@@ -42,13 +42,22 @@ export default function Footer() {
                 <Github size={20} />
               </a>
               <a
-                href="https://wa.me/14083121647"
+                href="https://x.com/adanfloresMX"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-gray-600 hover:text-primary transition-colors"
-                aria-label="WhatsApp"
+                aria-label="X (Twitter)"
               >
-                <MessageCircle size={20} />
+                <Twitter size={20} />
+              </a>
+              <a
+                href="https://scholar.google.com/citations?user=XjUs1owAAAAJ&hl=en"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-gray-600 hover:text-primary transition-colors"
+                aria-label="Google Scholar"
+              >
+                <GraduationCap size={20} />
               </a>
             </div>
 
@@ -64,10 +73,10 @@ export default function Footer() {
 
         <div className="mt-8 pt-6 border-t border-gray-200 flex flex-col md:flex-row justify-between items-center">
           <p className="text-gray-600 text-sm mb-4 md:mb-0">
-            Last updated: Dec 17th, 2025
+            Last updated: December 2026
           </p>
 
-          <nav className="flex gap-6">
+          <nav className="flex flex-wrap justify-center gap-x-6 gap-y-2">
             <a
               href="#home"
               onClick={(e) => {

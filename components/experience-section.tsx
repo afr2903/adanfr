@@ -23,7 +23,7 @@ export default function ExperienceSection() {
   )
 }
 
-function ExperienceCard({ experience }) {
+function ExperienceCard({ experience }: { experience: (typeof experiences)[number] }) {
   const [isModalOpen, setIsModalOpen] = useState(false)
   const [currentImageIndex, setCurrentImageIndex] = useState(0)
 
@@ -49,14 +49,16 @@ function ExperienceCard({ experience }) {
         <div className="flex flex-col h-full">
           <div className="flex items-start justify-between mb-4">
             <div className="w-12 h-12 rounded-full overflow-hidden bg-gray-200 flex items-center justify-center shrink-0">
-              {experience.logo && (
+              {experience.logo ? (
                 <Image
-                  src={experience.logo || "/placeholder.svg"}
+                  src={experience.logo}
                   alt={experience.company}
                   width={48}
                   height={48}
                   className="object-cover"
                 />
+              ) : (
+                <span aria-hidden="true" className="font-bold text-primary">{experience.company[0]}</span>
               )}
             </div>
 
@@ -95,7 +97,7 @@ function ExperienceCard({ experience }) {
             </button>
 
             <div className="p-8">
-              <h2 className="text-2xl font-bold mb-6">{experience.role}</h2>
+              <h2 className="text-2xl font-bold mb-6 pr-10">{experience.role}</h2>
 
               {hasImages && (
                 <div className="mb-8 relative">
