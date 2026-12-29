@@ -17,7 +17,7 @@ export default function Footer() {
           <div className="mb-6 md:mb-0">
             <h3 className="text-xl font-bold mb-2">Adán Flores Ramírez</h3>
             <p className="text-gray-600 max-w-md">
-              Roboticist at Physical Intelligence (π).
+              Engineering at Physical Intelligence (π).
             </p>
           </div>
 

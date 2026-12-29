@@ -88,7 +88,7 @@ export default function HeroSection() {
             </span>
           </h1>
           <p className="text-xl md:text-2xl text-white/90 mb-2">
-            Roboticist at Physical Intelligence (π)
+            Engineering at Physical Intelligence (π)
           </p>
           <p className="text-base md:text-lg text-white/70 mb-8">from San Luis Potosí, México.</p>
 

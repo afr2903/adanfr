@@ -23,7 +23,8 @@ export default function AboutSection() {
             <div className="space-y-4 text-gray-700">
               <p>
                 The summer after fifth grade, I built my first sumo robot at robotics camp.
-                Since then, I’ve worked on robots that play soccer, help around the house, and lately, fold laundry.
+                Since then, I’ve worked on robots that play soccer, help around the house, and lately, tackle
+                general-purpose tasks with nearly a 7-minute physical task horizon.
               </p>
               <p>
                 At{" "}

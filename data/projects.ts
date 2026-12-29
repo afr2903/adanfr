@@ -3,7 +3,7 @@ export const projects = [
     id: "pi1",
     title: "π₁ · Expanding the Horizon of Physical Autonomy",
     category: "Research",
-    image: "/images/projects/pi1-oven.jpg",
+    image: "/images/projects/pi1-horizon.jpg",
     projectInfo: [
       "π₁ is Physical Intelligence’s action-native foundation model for general-purpose robotics, trained jointly on vision, language, video, and robot actions to carry out complex, long-horizon physical tasks.",
       "In the release, π₁ handles multi-step work across unfamiliar kitchens, bedrooms, and workbenches: unpacking groceries, cooking a roasted vegetable dish, folding and putting away laundry, packing hardware kits, and assembling wire harnesses.",
@@ -15,6 +15,7 @@ export const projects = [
     date: "December 2026",
     details: {
       images: [
+        "/images/projects/pi1-horizon.jpg",
         "/images/projects/pi1-wiring.jpg",
         "/images/projects/pi1-laundry.jpg",
         "/images/projects/pi1-groceries.jpg",

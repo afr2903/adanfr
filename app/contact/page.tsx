@@ -3,7 +3,7 @@ import ContactSection from "@/components/contact-section"
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: "Reach Adán Flores Ramírez (Roboticist at Physical Intelligence) on LinkedIn, X, or via contact form.",
+  description: "Reach Adán Flores Ramírez (Engineering at Physical Intelligence) on LinkedIn, X, or via contact form.",
   alternates: { canonical: "/contact" },
 }
 

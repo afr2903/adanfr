@@ -1,6 +1,6 @@
 # Adán Flores Ramírez
 
-> Roboticist and Member of Technical Staff at Physical Intelligence (π).
+> Member of Technical Staff (Engineering) at Physical Intelligence (π).
 
 Also known as: Adán Flores, Adan Flores, Adan Flores Ramirez, Adán Flores-Ramírez, adanfr.
 From: San Luis Potosí, México. Currently based in the San Francisco Bay Area.
@@ -8,7 +8,7 @@ Website: https://adanfr.com
 
 ## Current Role
 
-- **Member of Technical Staff, Physical Intelligence (π)** (May 2026 – Present, San Francisco Bay Area)
+- **Member of Technical Staff (Engineering), Physical Intelligence (π)** (May 2026 – Present, San Francisco Bay Area)
   - Company website: https://www.pi.website/
   - Focus: Robot reliability across hardware, software, and learned policies; studying how differences in hardware and software affect the performance of learned policies.
   - Contributed to **π₁: Expanding the Horizon of Physical Autonomy** (December 2026), working on robot reliability for π₁.

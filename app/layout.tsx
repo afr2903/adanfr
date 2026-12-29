@@ -24,11 +24,11 @@ const dmSans = DM_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL("https://adanfr.com"),
   title: {
-    default: "Adán Flores Ramírez | Roboticist at Physical Intelligence (π)",
+    default: "Adán Flores Ramírez | Engineering at Physical Intelligence (π)",
     template: "%s | Adán Flores Ramírez",
   },
   description:
-    "Adán Flores Ramírez (Adán Flores) is a Roboticist and Member of Technical Staff at Physical Intelligence (π) in the San Francisco Bay Area, working on robot reliability, hardware-software integration, and general-purpose robotics (π₁).",
+    "Adán Flores Ramírez (Adán Flores) is on the Engineering team (Member of Technical Staff) at Physical Intelligence (π) in the San Francisco Bay Area, working on robot reliability, hardware-software integration, and general-purpose robotics (π₁).",
   keywords: [
     "Adán Flores Ramírez",
     "Adán Flores",
@@ -68,9 +68,9 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://adanfr.com",
     siteName: "Adán Flores Ramírez",
-    title: "Adán Flores Ramírez | Roboticist at Physical Intelligence (π)",
+    title: "Adán Flores Ramírez | Engineering at Physical Intelligence (π)",
     description:
-      "Roboticist and Member of Technical Staff at Physical Intelligence (π). Robot reliability, hardware & software integration, and π₁.",
+      "Member of Technical Staff (Engineering) at Physical Intelligence (π). Robot reliability, hardware & software integration, and π₁.",
     firstName: "Adán",
     lastName: "Flores Ramírez",
     username: "adanfr",
@@ -79,15 +79,15 @@ export const metadata: Metadata = {
         url: "/images/og-preview.jpg",
         width: 1200,
         height: 630,
-        alt: "Adán Flores Ramírez — Roboticist at Physical Intelligence (π)",
+        alt: "Adán Flores Ramírez — Engineering at Physical Intelligence (π)",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Adán Flores Ramírez | Roboticist at Physical Intelligence (π)",
+    title: "Adán Flores Ramírez | Engineering at Physical Intelligence (π)",
     description:
-      "Roboticist and Member of Technical Staff at Physical Intelligence (π). Robot reliability, hardware & software integration, and π₁.",
+      "Member of Technical Staff (Engineering) at Physical Intelligence (π). Robot reliability, hardware & software integration, and π₁.",
     creator: "@adanfloresMX",
     images: ["/images/og-preview.jpg"],
   },
@@ -109,7 +109,7 @@ const structuredData = {
       "@type": "ProfilePage",
       "@id": "https://adanfr.com/#profilepage",
       url: "https://adanfr.com",
-      name: "Adán Flores Ramírez | Roboticist at Physical Intelligence (π)",
+      name: "Adán Flores Ramírez | Engineering at Physical Intelligence (π)",
       isPartOf: { "@id": "https://adanfr.com/#website" },
       mainEntity: { "@id": "https://adanfr.com/#person" },
       dateModified: "2026-12-29",
@@ -127,7 +127,7 @@ const structuredData = {
       ],
       url: "https://adanfr.com",
       image: "https://adanfr.com/images/headshot.jpg",
-      jobTitle: "Member of Technical Staff",
+      jobTitle: "Member of Technical Staff (Engineering)",
       description:
         "Roboticist from San Luis Potosí, México working on robot reliability, hardware and software integration, and learned policy performance at Physical Intelligence (π). Contributor to π₁ and featured on camera as Adán (Member of Technical Staff) presenting the autonomous wire harness assembly demonstration in the π₁ launch film.",
       worksFor: {
