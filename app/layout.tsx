@@ -102,7 +102,7 @@ const structuredData = {
       url: "https://adanfr.com",
       name: "Adán Flores Ramírez",
       description:
-        "Portfolio and public profile of Adán Flores Ramírez, Roboticist at Physical Intelligence (π).",
+        "Portfolio and public profile of Adán Flores Ramírez, Member of Technical Staff (Engineering) at Physical Intelligence (π).",
       inLanguage: "en",
     },
     {
