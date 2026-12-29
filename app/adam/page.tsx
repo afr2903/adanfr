@@ -268,8 +268,7 @@ export default function ChatPage() {
     try {
       const draft = {
         name: "Adán Flores",
-        email: "adan@example.com",
-        phone: "+1 (408) 312-1647",
+        linkedin: "linkedin.com/in/adanfr",
         sections: [
           {
             title: "Summary",

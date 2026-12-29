@@ -4,6 +4,7 @@ import { projects } from "@/data/projects"
 import { education } from "@/data/education"
 import { b as bamlClient } from "../../../baml_client"
 import type { ResumeData, ResumeSection } from "@/types/resume"
+import { resumeContact } from "@/data/resume-contact"
 
 // Fallback resume when BAML/LLM is unavailable
 function generateFallbackResume(userMessages: string[]): ResumeData {
@@ -11,15 +12,7 @@ function generateFallbackResume(userMessages: string[]): ResumeData {
   const relevantProjects = projects.slice(0, 2)
 
   return {
-    contact: {
-      name: "Adán Flores Ramírez",
-      phone: "+1 (408) 312-1647",
-      email: "afr102903@gmail.com",
-      linkedin: "linkedin.com/in/afr2903",
-      github: "github.com/afr2903",
-      website: "adanfr.com",
-      location: "San Luis Potosí, Mexico",
-    },
+    contact: resumeContact,
     summary: userMessages.length > 0
       ? `Software engineer with experience in robotics, AI, and full-stack development. Seeking opportunities aligned with: ${userMessages.slice(-1)[0].substring(0, 100)}...`
       : undefined,
@@ -153,15 +146,7 @@ function transformBAMLResponse(bamlResponse: any): ResumeData {
   })
 
   return {
-    contact: {
-      name: "Adán Flores Ramírez",
-      phone: "+1 (408) 312-1647",
-      email: "afr102903@gmail.com",
-      linkedin: "linkedin.com/in/adanfr",
-      github: "github.com/afr2903",
-      website: "adanfr.com",
-      location: "San Luis Potosí, Mexico",
-    },
+    contact: resumeContact,
     summary: resume.summary,
     sections: transformedSections,
   }
