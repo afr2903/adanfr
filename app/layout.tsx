@@ -22,9 +22,9 @@ const dmSans = DM_Sans({
 })
 
 export const metadata: Metadata = {
-  title: "Adán Flores | Robotics & AI Engineer",
+  title: "Adán Flores | Robotics Engineer",
   description:
-    "Personal portfolio of Adán Flores, a Research Engineer specializing in human-computer interaction.",
+    "Adán Flores Ramírez, robotics engineer from San Luis Potosí, México. Robot reliability at Physical Intelligence, service robotics and RoboCup.",
     generator: 'v0.dev'
 }
 

@@ -11,8 +11,7 @@ export default function HeroSection() {
 
   const phrases = [
     "Adán Flores",
-    "a Researcher",
-    "an Engineer",
+    "a roboticist",
   ]
 
   useEffect(() => {
@@ -83,7 +82,7 @@ export default function HeroSection() {
           <h1 className="text-2xl md:text-3xl font-light mb-4">Hi!</h1>
           <h2 className="text-5xl md:text-7xl font-bold mb-6">
             I'm{" "}
-            <span className="text-primary inline-block min-w-[300px] text-left">
+            <span className="text-primary inline-block">
               {text}
               <span className="animate-pulse ml-1">|</span>
             </span>

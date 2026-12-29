@@ -17,28 +17,34 @@ export default function AboutSection() {
 
           <div className="md:w-2/3">
             <h3 className="text-3xl font-bold mb-6">
-              I'm <span className="text-primary">Adán Flores-Ramírez</span>, a Research Engineer 
+              I'm <span className="text-primary">Adán Flores-Ramírez</span>, a robotics engineer
             </h3>
 
             <div className="space-y-4 text-gray-700">
               <p>
-              The technology to improve people's lives exists. What doesn't exist is the bridge between what technology <em>can</em> do and what people actually <em>adopt</em>. I build that bridge through Human-Computer Interaction.
+                The summer after fifth grade, I built my first sumo robot at a camp in San Luis Potosí.
+                Since then, I’ve worked on robots that play soccer, help around the house and, lately, fold laundry.
               </p>
               <p>
-              I lead teams, build assistive robotics platforms, and develop AI systems that work without expensive infrastructure.
-              Driven to bring first-world innovation back home: making technology accessible, beneficial, and transformative for communities often overlooked.
+                At <a className="text-primary hover:underline" href="https://www.pi.website/">Physical Intelligence</a>,
+                I work on keeping the robots running. Some days that means debugging software.
+                Other days it means getting a closer look at what’s happening with a robot arm.
+              </p>
+              <p>
+                I’m especially interested in what it would take to make robots useful in places where
+                there’s plenty of work and too few people to do it, including back home in México.
               </p>
             </div>
 
             <div className="mt-8">
             <h4 className="text-xl font-semibold mb-3">Interests:</h4>
               <div className="flex flex-wrap gap-2">
-                <span className="px-3 py-1 bg-gray-100 rounded-full text-sm text-gray-700">Human-Computer Interaction</span>
-                <span className="px-3 py-1 bg-gray-100 rounded-full text-sm text-gray-700">Robotics</span>
+                <span className="px-3 py-1 bg-gray-100 rounded-full text-sm text-gray-700">Robot Learning</span>
+                <span className="px-3 py-1 bg-gray-100 rounded-full text-sm text-gray-700">Mechatronics</span>
                 <span className="px-3 py-1 bg-gray-100 rounded-full text-sm text-gray-700">
-                  Artificial Intelligence
+                  Robot Reliability
                 </span>
-                <span className="px-3 py-1 bg-gray-100 rounded-full text-sm text-gray-700">Product Design</span>
+                <span className="px-3 py-1 bg-gray-100 rounded-full text-sm text-gray-700">Service Robotics</span>
               </div>
             </div>
           </div>
