@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react"
 import Image from "next/image"
-import { Menu, X, FileText, Linkedin, Github, MessageCircle, GraduationCap } from "lucide-react"
+import { Menu, X, FileText, Linkedin, Github, Twitter, GraduationCap } from "lucide-react"
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false)
@@ -151,13 +151,13 @@ export default function Navbar() {
             <Github size={20} />
           </a>
            <a
-            href="https://wa.me/14083121647"
+            href="https://x.com/adanfloresMX"
             target="_blank"
             rel="noopener noreferrer"
             className="text-white/70 hover:text-primary transition-colors"
-            aria-label="WhatsApp"
+            aria-label="X (Twitter)"
           >
-            <MessageCircle size={20} />
+            <Twitter size={20} />
           </a>
            <a
             href="/Adan_Flores_resume.pdf"
@@ -274,13 +274,13 @@ export default function Navbar() {
                 <Github size={20} />
               </a>
                <a
-                 href="https://wa.me/14083121647"
+                 href="https://x.com/adanfloresMX"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-white/70 hover:text-primary transition-colors"
-                aria-label="WhatsApp"
+                aria-label="X (Twitter)"
               >
-                <MessageCircle size={20} />
+                <Twitter size={20} />
               </a>
                <a
                  href="/Adan_Flores_resume.pdf"

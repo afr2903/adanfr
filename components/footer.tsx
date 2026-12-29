@@ -1,6 +1,6 @@
 "use client"
 
-import { Linkedin, Github, MessageCircle, ArrowUp } from "lucide-react"
+import { Linkedin, Github, Twitter, ArrowUp } from "lucide-react"
 
 export default function Footer() {
   const scrollToTop = () => {
@@ -42,13 +42,13 @@ export default function Footer() {
                 <Github size={20} />
               </a>
               <a
-                href="https://wa.me/14083121647"
+                href="https://x.com/adanfloresMX"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-gray-600 hover:text-primary transition-colors"
-                aria-label="WhatsApp"
+                aria-label="X (Twitter)"
               >
-                <MessageCircle size={20} />
+                <Twitter size={20} />
               </a>
             </div>
 

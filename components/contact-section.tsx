@@ -2,7 +2,7 @@
 
 import { useState, useRef } from "react"
 import type React from "react"
-import { Send, Mail, MapPin, Phone } from "lucide-react"
+import { Send, Linkedin, Twitter } from "lucide-react"
 import emailjs from "@emailjs/browser"
 
 export default function ContactSection() {
@@ -30,7 +30,6 @@ export default function ContactSection() {
     setSubmitError(false)
 
     try {
-      // Replace these with your actual EmailJS service ID, template ID, and public key
       const serviceId = "service_l2n6zvj"
       const templateId = "template_7k3mx64"
       const publicKey = "EXjW7JD2MiMNj_SfN"
@@ -45,7 +44,7 @@ export default function ContactSection() {
     } catch (error) {
       console.error("Failed to send email:", error)
       setSubmitError(true)
-      setSubmitMessage("Failed to send your message. Please try again later.")
+      setSubmitMessage("I couldn’t receive your message. Please try LinkedIn or X instead.")
     } finally {
       setIsSubmitting(false)
     }
@@ -62,41 +61,18 @@ export default function ContactSection() {
           <div>
             <h3 className="text-2xl font-bold mb-6">Get in Touch</h3>
             <p className="text-white/70 mb-8">
-              If you have any questions or would like to discuss potential collaborations, feel free to contact me.
+              The easiest way to reach me is on LinkedIn or X. You can also use the form here.
             </p>
 
             <div className="space-y-6">
-              <div className="flex items-start gap-4">
-                <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center shrink-0">
-                  <MapPin className="w-5 h-5 text-primary" />
-                </div>
-                <div>
-                  <h4 className="font-medium mb-1 text-white">Location</h4>
-                  <p className="text-white/70">San Luis Potosí, México</p>
-                </div>
-              </div>
-
-              <div className="flex items-start gap-4">
-                <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center shrink-0">
-                  <Mail className="w-5 h-5 text-primary" />
-                </div>
-                <div>
-                  <h4 className="font-medium mb-1 text-white">Email</h4>
-                  <a href="mailto:afr102903@gmail.com" className="text-primary hover:underline">
-                    afr102903@gmail.com
-                  </a>
-                </div>
-              </div>
-
-              <div className="flex items-start gap-4">
-                <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center shrink-0">
-                  <Phone className="w-5 h-5 text-primary" />
-                </div>
-                <div>
-                  <h4 className="font-medium mb-1 text-white">Phone</h4>
-                  <p className="text-white/70">+1 (408) 312-1647</p>
-                </div>
-              </div>
+              <a className="flex items-center gap-4 hover:text-primary" href="https://www.linkedin.com/in/adanfr/">
+                <Linkedin className="w-5 h-5 text-primary" />
+                LinkedIn · Adán Flores Ramírez
+              </a>
+              <a className="flex items-center gap-4 hover:text-primary" href="https://x.com/adanfloresMX">
+                <Twitter className="w-5 h-5 text-primary" />
+                X (Twitter) · @adanfloresMX
+              </a>
             </div>
           </div>
 
