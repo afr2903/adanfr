@@ -1,5 +1,25 @@
 export const experiences = [
   {
+    id: "physical-intelligence",
+    logo: "/images/logos/pi.png",
+    company: "Physical Intelligence",
+    role: "Robotics Engineer",
+    period: "2026 - Present",
+    description: "Robot reliability across the fleet, including the robots behind π₁.",
+    details: {
+      description: [
+        "I work with researchers, operators and technicians to keep robots running for data collection and evaluation.",
+        "I build tools for diagnosing faults and work through issues across the robot hardware and software.",
+        "For π₁, I helped keep the robots running through evaluations and filming. I also narrated part of the launch video.",
+      ],
+      organization: "Physical Intelligence",
+      period: "2026 - Present",
+      location: "San Francisco, CA",
+      skills: ["Robotics", "Python", "C++", "Diagnostics"],
+      images: ["/images/experiences/pi-robot.jpg"],
+    },
+  },
+  {
     id: "rikomx",
     logo: "/images/logos/stealth.jpeg",
     company: "RikoMX",
