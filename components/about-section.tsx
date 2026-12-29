@@ -44,6 +44,15 @@ export default function AboutSection() {
                   rel="noopener noreferrer"
                 >
                   π₁
+                </a>{" "}
+                and presented the wire harness demonstration in the{" "}
+                <a
+                  className="text-primary hover:underline"
+                  href="https://www.youtube.com/watch?v=4-RioE5w_tM"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  launch film
                 </a>
                 .
               </p>

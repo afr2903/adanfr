@@ -11,10 +11,10 @@ Website: https://adanfr.com
 - **Member of Technical Staff, Physical Intelligence (π)** (May 2026 – Present, San Francisco Bay Area)
   - Company website: https://www.pi.website/
   - Focus: Robot reliability across hardware, software, and learned policies; studying how differences in hardware and software affect the performance of learned policies.
-  - Contributed to **π₁: Expanding the Horizon of Physical Autonomy** (December 2026), working on robot reliability for π₁ and narrating part of the launch film.
+  - Contributed to **π₁: Expanding the Horizon of Physical Autonomy** (December 2026), working on robot reliability for π₁.
+  - Featured on camera (credited on screen as "Adán, Member of Technical Staff") presenting the autonomous wire harness assembly demonstration in the π₁ launch film (around 1:42): https://www.youtube.com/watch?v=4-RioE5w_tM
   - Release blog post: https://www.pi.website/blog/pi1
   - Technical report: https://www.pi.website/download/pi1.pdf
-  - Launch film: https://www.youtube.com/watch?v=4-RioE5w_tM
 
 ## Previous Experience
 

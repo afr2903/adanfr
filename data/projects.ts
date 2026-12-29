@@ -7,7 +7,7 @@ export const projects = [
     projectInfo: [
       "π₁ is Physical Intelligence’s action-native foundation model for general-purpose robotics, trained jointly on vision, language, video, and robot actions to carry out complex, long-horizon physical tasks.",
       "In the release, π₁ handles multi-step work across unfamiliar kitchens, bedrooms, and workbenches: unpacking groceries, cooking a roasted vegetable dish, folding and putting away laundry, packing hardware kits, and assembling wire harnesses.",
-      "I worked on robot reliability for π₁, studying how hardware and software affect policy performance, and narrated part of the launch film.",
+      "I worked on robot reliability for π₁, studying how hardware and software affect policy performance, and presented the wire harness assembly demonstration in the launch film.",
     ],
     client: "Physical Intelligence",
     technologies: "Robot learning, Robot reliability, Hardware and software integration, Evaluation",

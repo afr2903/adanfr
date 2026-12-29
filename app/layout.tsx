@@ -129,7 +129,7 @@ const structuredData = {
       image: "https://adanfr.com/images/headshot.jpg",
       jobTitle: "Member of Technical Staff",
       description:
-        "Roboticist from San Luis Potosí, México working on robot reliability, hardware and software integration, and learned policy performance at Physical Intelligence (π), including contributions to π₁.",
+        "Roboticist from San Luis Potosí, México working on robot reliability, hardware and software integration, and learned policy performance at Physical Intelligence (π). Contributor to π₁ and featured on camera as Adán (Member of Technical Staff) presenting the autonomous wire harness assembly demonstration in the π₁ launch film.",
       worksFor: {
         "@type": "Organization",
         name: "Physical Intelligence",
@@ -183,6 +183,23 @@ const structuredData = {
         url: "https://www.pi.website/",
       },
       contributor: { "@id": "https://adanfr.com/#person" },
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://adanfr.com/#pi1-launch-film",
+      name: "π₁: Expanding the Horizon of Physical Autonomy — Launch Film",
+      description:
+        "Physical Intelligence launch film for π₁ featuring Adán Flores Ramírez (credited on screen as Adán, Member of Technical Staff) presenting the autonomous wire harness assembly demonstration.",
+      url: "https://www.youtube.com/watch?v=4-RioE5w_tM",
+      embedUrl: "https://www.youtube.com/embed/4-RioE5w_tM",
+      thumbnailUrl: "https://adanfr.com/images/projects/pi1-oven.jpg",
+      uploadDate: "2026-12-16",
+      publisher: {
+        "@type": "Organization",
+        name: "Physical Intelligence",
+        url: "https://www.pi.website/",
+      },
+      actor: { "@id": "https://adanfr.com/#person" },
     },
     {
       "@type": "ScholarlyArticle",

@@ -9,7 +9,7 @@ export const experiences = [
     details: {
       description: [
         "Work on robot reliability and study how differences in hardware and software affect the performance of learned policies.",
-        "Contributed to π₁, Physical Intelligence’s action-native foundation model for general-purpose, long-horizon robotic control.",
+        "Contributed to π₁, Physical Intelligence’s action-native foundation model for general-purpose, long-horizon robotic control, and presented the wire harness assembly demonstration in the launch film.",
       ],
       organization: "Physical Intelligence (π)",
       period: "May 2026 - Present",
