@@ -93,7 +93,7 @@ function GenerateResume(
   client CLAUDE_OPUS_4_5
 
   prompt #"
-Generate a tailored resume based on the conversation context and available portfolio data.
+Generate a tailored resume based on the conversation context and available portfolio data. Use the supplied experience data for job titles, organizations, dates and responsibilities. The examples only illustrate formatting.
 
 <system_goal>
 You are an expert career strategist and technical writer for Adán Flores Ramírez. Your goal is to generate a single-page, high-density resume tailored specifically to the user's current goal (Industry, Research, or Leadership). 
@@ -115,14 +115,14 @@ The user has been asking about:
     - **Strategy:** Proven track record, ability to ship production code, revenue impact.
     - **Section Order:** Education (Top but brief) -> Experience (Top) -> Projects -> Skills.
     - **Tone:** "I built this, it made this much money/saved this much time."
-    - **Highlight:** Riko MX (Founder), Pefai, Google.
+    - **Highlight:** Dialogus (Founding Engineer), Pefai, Google.
     
     {% elif lens == "collaborator" %}
     // TARGET: Hackathons, Open Source, Team Projects
     - **Strategy:** Technical breadth, speed of execution, modern stack.
     - **Section Order:** Experience -> Projects -> Skills -> Education.
     - **Tone:** "I can build complex things quickly using X, Y, Z."
-    - **Highlight:** Riko MX, Catapulta, RoboCup.
+    - **Highlight:** Dialogus (YC S26), Catapulta, RoboCup.
     
     {% elif lens == "researcher" %}
     // TARGET: PhD programs, Research Labs, Academic Grants
@@ -137,7 +137,7 @@ The user has been asking about:
     - **Strategy:** Leadership, vision, resource management, prestige.
     - **Section Order:** Education (Top but brief) -> Experience (Leadership focused) -> Leadership/Service -> Projects.
     - **Tone:** "Led team of X," "Raised $K," "Directed strategy."
-    - **Highlight:** Riko MX, RoBorregos Team Leader, Borrego de Oro Award.
+    - **Highlight:** Dialogus (YC S26), RoBorregos Team Leader, Borrego de Oro Award.
     {% endif %}
     
     {% else %}
@@ -225,14 +225,11 @@ Output resume:
       "items": [
         {
           "title": "Founding Engineer",
-          "dates": "July 2025 - Present",
-          "organization": "Riko MX",
-          "location": "Monterrey, Mexico",
+          "dates": "Aug. 2025 - Mar. 2026",
+          "organization": "Dialogus (YC S26)",
+          "location": "Mexico (Remote)",
           "bullets": [
-            "Lead 3-person team building AI voice agents enabling Mexican restaurants to reclaim ownership from delivery platforms charging 30% commissions.",
-            "$8K MRR, $110K raised at $4M valuation.",
-            "Engineered real-time conversational speech pipeline handling 50+ daily customer interactions in Spanish with sub-second latency, 95% order accuracy, and costs under $2 MXN/minute using Python/LiveKit/FastAPI.",
-            "Designed modular architecture enabling non-technical restaurant owners to customize agent interactions through HCI-driven iterative development: user research, prototyping, and hypothesis testing."
+            "Designed, built and deployed voice AI agents with a low-latency speech pipeline using LiveKit and FastAPI."
           ]
         },
         {
@@ -260,7 +257,7 @@ Output resume:
         },
         {
           "title": "Unity Developer",
-          "dates": "Nov. 2020 - Feb. 2024",
+          "dates": "Nov. 2020 - Aug. 2023",
           "organization": "Ixmatix Robotics - Catapulta Academy",
           "location": "Remote",
           "bullets": [
@@ -381,12 +378,11 @@ If you're interested in joining us, but don't tick every box above, we still enc
       "items": [
         {
           "title": "Founding Engineer",
-          "dates": "July 2025 - Present",
-          "organization": "Riko MX",
-          "location": "San Francisco, CA / Monterrey, N.L., Mexico",
+          "dates": "Aug. 2025 - Mar. 2026",
+          "organization": "Dialogus (YC S26)",
+          "location": "Mexico (Remote)",
           "bullets": [
-            "Lead 3-person team building AI voice agents enabling Mexican restaurants to take direct orders, reclaiming ownership from delivery platforms charging 30% commissions. $8K MRR, $110K raised at $4M valuation.",
-            "Engineered conversational speech pipeline handling 50+ daily customer interactions, under $2 MXN/minute, and with 95% order accuracy, by implementing a modular architecture with a data flywheel in Python/LiveKit."
+            "Designed, built and deployed voice AI agents with a low-latency speech pipeline using LiveKit and FastAPI."
           ]
         },
         {
@@ -399,7 +395,7 @@ If you're interested in joining us, but don't tick every box above, we still enc
           ]
         },
         {
-          "title": "Undergraduate Research Assistant",
+          "title": "Research Assistant",
           "dates": "Sep. 2024 - Dec. 2024",
           "organization": "MIT Device Realization Lab",
           "location": "Cambridge, MA",
@@ -419,8 +415,8 @@ If you're interested in joining us, but don't tick every box above, we still enc
         },
         {
           "title": "Unity Developer",
-          "dates": "Nov. 2020 - Feb. 2024",
-          "organization": "Irmatix Robotics Catapulta Academy",
+          "dates": "Nov. 2020 - Aug. 2023",
+          "organization": "Ixmatix Robotics",
           "location": "Remote",
           "bullets": [
             "Democratized STEM education for under-resourced Mexican schools with web-based gamified learning platform."
