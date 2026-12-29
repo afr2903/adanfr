@@ -169,7 +169,7 @@ export default function Navbar() {
             <FileText size={20} />
           </a>
           <a
-            href="https://scholar.google.com/citations?user=lwm1mIEAAAAJ"
+            href="https://scholar.google.com/citations?user=XjUs1owAAAAJ&hl=en"
             target="_blank"
             rel="noopener noreferrer"
             className="text-white/70 hover:text-primary transition-colors"
@@ -292,7 +292,7 @@ export default function Navbar() {
                 <FileText size={20} />
               </a>
               <a
-                href="https://scholar.google.com/citations?user=lwm1mIEAAAAJ"
+                href="https://scholar.google.com/citations?user=XjUs1owAAAAJ&hl=en"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-white/70 hover:text-primary transition-colors"
