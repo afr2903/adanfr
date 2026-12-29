@@ -95,7 +95,7 @@ function ExperienceCard({ experience }) {
             </button>
 
             <div className="p-8">
-              <h2 className="text-2xl font-bold mb-6">{experience.role}</h2>
+              <h2 className="text-2xl font-bold mb-6 pr-10">{experience.role}</h2>
 
               {hasImages && (
                 <div className="mb-8 relative">

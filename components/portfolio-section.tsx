@@ -97,7 +97,7 @@ export default function PortfolioSection() {
               </button>
 
               <div className="p-8">
-                <h2 className="text-2xl font-bold mb-6">{selectedProject.title}</h2>
+                <h2 className="text-2xl font-bold mb-6 pr-10">{selectedProject.title}</h2>
 
                 {selectedProject.details &&
                   selectedProject.details.images &&
@@ -167,7 +167,7 @@ export default function PortfolioSection() {
                     <h3 className="text-lg font-medium mb-4">Details:</h3>
                     <div className="space-y-3">
                       <div>
-                        <span className="text-white/50">Client: </span>
+                        <span className="text-white/50">Organization: </span>
                         <span>{selectedProject.client}</span>
                       </div>
                       <div>
