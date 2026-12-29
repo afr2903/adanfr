@@ -23,7 +23,7 @@ export default function ExperienceSection() {
   )
 }
 
-function ExperienceCard({ experience }) {
+function ExperienceCard({ experience }: { experience: (typeof experiences)[number] }) {
   const [isModalOpen, setIsModalOpen] = useState(false)
   const [currentImageIndex, setCurrentImageIndex] = useState(0)
 
