@@ -49,14 +49,16 @@ function ExperienceCard({ experience }) {
         <div className="flex flex-col h-full">
           <div className="flex items-start justify-between mb-4">
             <div className="w-12 h-12 rounded-full overflow-hidden bg-gray-200 flex items-center justify-center shrink-0">
-              {experience.logo && (
+              {experience.logo ? (
                 <Image
-                  src={experience.logo || "/placeholder.svg"}
+                  src={experience.logo}
                   alt={experience.company}
                   width={48}
                   height={48}
                   className="object-cover"
                 />
+              ) : (
+                <span aria-hidden="true" className="font-bold text-primary">{experience.company[0]}</span>
               )}
             </div>
 
