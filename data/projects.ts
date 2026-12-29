@@ -1,5 +1,32 @@
 export const projects = [
   {
+    id: "pi1",
+    title: "π₁ · Expanding the Horizon of Physical Autonomy",
+    category: "Research",
+    image: "/images/projects/pi1-oven.jpg",
+    projectInfo: [
+      "Where do the groceries go? In one of our π₁ demos, the instructions specified which items went in the fridge and which to leave by the cutting board. The robot had to find its way around a kitchen it had never seen in training.",
+      "The team also adapted π₁ to tasks like putting away laundry, preparing a dish and assembling a wire harness.",
+      "I worked on robot reliability during the evaluations and filming, and narrated part of the launch film.",
+    ],
+    client: "Physical Intelligence",
+    technologies: "Robot learning, Robot evaluation, Hardware and software integration",
+    industry: "Robotics",
+    date: "December 2026",
+    details: {
+      images: [
+        "/images/projects/pi1-groceries.jpg",
+        "/images/projects/pi1-wiring.jpg",
+        "/images/projects/pi1-oven.jpg",
+      ],
+    },
+    urls: [
+      { icon: "fa-solid fa-link", name: "Release and demonstrations", link: "https://www.pi.website/blog/pi1" },
+      { icon: "fa-solid fa-file", name: "Technical report", link: "https://www.pi.website/download/pi1.pdf" },
+      { icon: "fa-brands fa-youtube", name: "Launch film", link: "https://www.youtube.com/watch?v=4-RioE5w_tM" },
+    ],
+  },
+  {
     id: "frida-cortex",
     title: "Taming the LLM: Reliable Task Planning for Robotics using Parsing and Grounding",
     category: "Research",
