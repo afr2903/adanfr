@@ -17,7 +17,7 @@ export default function AboutSection() {
 
           <div className="md:w-2/3">
             <h3 className="text-3xl font-bold mb-6">
-              I'm <span className="text-primary">Adán Flores-Ramírez</span>, a robotics engineer
+              I'm <span className="text-primary">Adán Flores Ramírez</span>, a Roboticist
             </h3>
 
             <div className="space-y-4 text-gray-700">
@@ -27,8 +27,7 @@ export default function AboutSection() {
               </p>
               <p>
                 At <a className="text-primary hover:underline" href="https://www.pi.website/">Physical Intelligence</a>,
-                I work on keeping the robots running. Some days that means debugging software.
-                Other days it means getting a closer look at what’s happening with a robot arm.
+                I work on robot reliability and how hardware and software relate to the performance of learned policies.
               </p>
               <p>
                 I’m especially interested in what it would take to make robots useful in places where

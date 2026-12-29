@@ -11,7 +11,7 @@ export default function HeroSection() {
 
   const phrases = [
     "Adán Flores",
-    "a roboticist",
+    "a Roboticist",
   ]
 
   useEffect(() => {

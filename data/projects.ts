@@ -7,7 +7,7 @@ export const projects = [
     projectInfo: [
       "Where do the groceries go? In one of our π₁ demos, the instructions specified which items went in the fridge and which to leave by the cutting board. The robot had to find its way around a kitchen it had never seen in training.",
       "The team also adapted π₁ to tasks like putting away laundry, preparing a dish and assembling a wire harness.",
-      "I worked on robot reliability during the evaluations and filming, and narrated part of the launch film.",
+      "I worked on robot reliability for π₁ and narrated part of the launch film.",
     ],
     client: "Physical Intelligence",
     technologies: "Robot learning, Robot evaluation, Hardware and software integration",
