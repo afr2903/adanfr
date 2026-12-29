@@ -3,27 +3,27 @@
 import { useEffect, useState } from "react"
 import { ArrowDown } from "lucide-react"
 
+const PHRASES = [
+  "Adán Flores",
+  "a Roboticist",
+]
+
 export default function HeroSection() {
   const [isVisible, setIsVisible] = useState(false)
-  const [text, setText] = useState("")
+  const [text, setText] = useState(PHRASES[0])
   const [currentIndex, setCurrentIndex] = useState(0)
   const [isTyping, setIsTyping] = useState(true)
-
-  const phrases = [
-    "Adán Flores",
-    "a Roboticist",
-  ]
 
   useEffect(() => {
     setIsVisible(true)
 
-    let timeout
+    let timeout: ReturnType<typeof setTimeout>
 
     if (isTyping) {
       // Typing effect
-      if (text.length < phrases[currentIndex].length) {
+      if (text.length < PHRASES[currentIndex].length) {
         timeout = setTimeout(() => {
-          setText(phrases[currentIndex].slice(0, text.length + 1))
+          setText(PHRASES[currentIndex].slice(0, text.length + 1))
         }, 100)
       } else {
         // Pause at the end of typing before starting to delete
@@ -39,14 +39,14 @@ export default function HeroSection() {
         }, 50)
       } else {
         // Move to the next phrase
-        setCurrentIndex((currentIndex + 1) % phrases.length)
+        setCurrentIndex((currentIndex + 1) % PHRASES.length)
         setIsTyping(true)
         timeout = setTimeout(() => {}, 500)
       }
     }
 
     return () => clearTimeout(timeout)
-  }, [text, isTyping, currentIndex, phrases])
+  }, [text, isTyping, currentIndex])
 
   const scrollToAbout = () => {
     const aboutSection = document.getElementById("about")
@@ -79,15 +79,18 @@ export default function HeroSection() {
             isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
           }`}
         >
-          <h1 className="text-2xl md:text-3xl font-light mb-4">Hi!</h1>
-          <h2 className="text-5xl md:text-7xl font-bold mb-6">
-            I'm{" "}
+          <p className="text-2xl md:text-3xl font-light mb-4">Hi!</p>
+          <h1 className="text-5xl md:text-7xl font-bold mb-6">
+            I&apos;m{" "}
             <span className="text-primary inline-block">
               {text}
-              <span className="animate-pulse ml-1">|</span>
+              <span className="animate-pulse ml-1" aria-hidden="true">|</span>
             </span>
-          </h2>
-          <p className="text-xl md:text-2xl text-white/80 mb-8">from San Luis Potosí, México.</p>
+          </h1>
+          <p className="text-xl md:text-2xl text-white/90 mb-2">
+            Roboticist at Physical Intelligence (π)
+          </p>
+          <p className="text-base md:text-lg text-white/70 mb-8">from San Luis Potosí, México.</p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a

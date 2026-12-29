@@ -1,0 +1,49 @@
+# Adán Flores Ramírez
+
+> Roboticist and Member of Technical Staff at Physical Intelligence (π).
+
+Also known as: Adán Flores, Adan Flores, Adan Flores Ramirez, Adán Flores-Ramírez, adanfr.
+From: San Luis Potosí, México. Currently based in the San Francisco Bay Area.
+Website: https://adanfr.com
+
+## Current Role
+
+- **Member of Technical Staff, Physical Intelligence (π)** (May 2026 – Present, San Francisco Bay Area)
+  - Company website: https://www.pi.website/
+  - Focus: Robot reliability across hardware, software, and learned policies; studying how differences in hardware and software affect the performance of learned policies.
+  - Contributed to **π₁: Expanding the Horizon of Physical Autonomy** (December 2026), working on robot reliability for π₁ and narrating part of the launch film.
+  - Release blog post: https://www.pi.website/blog/pi1
+  - Technical report: https://www.pi.website/download/pi1.pdf
+  - Launch film: https://www.youtube.com/watch?v=4-RioE5w_tM
+
+## Previous Experience
+
+- **Founding Engineer, Dialogus (YC S26)** (Aug. 2025 – Mar. 2026, Mexico, Remote): Designed, built, and deployed voice AI agents with a low-latency LiveKit and FastAPI speech pipeline.
+- **AI Engineer, Pefai** (Jan. 2025 – Sep. 2025, Mexico, Remote): Integrated AI agents into a product design platform and built tooling for model performance tracking and error handling.
+- **Researcher, Team Lead & Robotics Engineer, RoBorregos** (Sep. 2022 – Aug. 2025, Monterrey, Mexico): Autonomous service and warehouse robots for RoboCup@Home and IEEE LARC (1st place, IEEE LARC Open Challenge 2023); led task planning, software architecture, and team coordination.
+- **Research Assistant, Massachusetts Institute of Technology (MIT)** (Sep. 2024 – Dec. 2024, Cambridge, MA): AI for manufacturing at the Device Realization Laboratory’s FrED Factory; led a journal paper combining VR simulation, neural-network KPI prediction, and an LLM advisor.
+- **Software Engineer Intern, Google** (June 2024 – Sep. 2024, Sunnyvale, CA): C++ backend development for a parallel data ingestion pipeline on the Vertex AI self-service team.
+- **Research Assistant, Smart Factory MTY** (Jan. 2023 – May 2024, Monterrey, Mexico): Virtual and physical manufacturing cells with VR, industrial robots, computer vision, and ROS.
+- **AI Engineer & Unity Developer, Ixmatix Robotics** (Nov. 2020 – Mar. 2024, Monterrey, Mexico, Remote): Voice math tutor (ASR/TTS) and Unity/React WebGL educational RPG (Catapulta Academy).
+
+## Selected Publications & Projects
+
+- **π₁: Expanding the Horizon of Physical Autonomy** (Physical Intelligence, Dec. 2026) — Contributor. https://www.pi.website/blog/pi1
+- **Taming the LLM: Reliable Task Planning for Robotics using Parsing and Grounding** (MICAI 2025, Springer LNAI) — First author; Second-Best Student Paper Award. https://link.springer.com/chapter/10.1007/978-3-032-09037-9_24
+- **Software Toolkit for RoboCup@Home** (IEEE/SICE SII 2026) — First author. https://github.com/RoBorregos/home2
+- **Smart Factory Virtual Twin** (Conference on Learning Factories 2024, Springer LNNS) — https://link.springer.com/chapter/10.1007/978-3-031-65411-4_14
+- **Neuro-adaptive Meeting Room** (MIT Media Lab Hackathon Rising Star Award, 2024) — https://arxiv.org/abs/2410.21571
+
+## Education
+
+- **Tecnológico de Monterrey (ITESM)** — B.S. in Mechatronics Engineering (Aug. 2021 – June 2025, GPA 96/100, Academic Scholarship, Borrego de Oro Award for Leadership in Professional Development).
+- **Massachusetts Institute of Technology** — Data Science and Machine Learning Program (Dec. 2024 – Mar. 2025, 98/100).
+
+## Official Links
+
+- Website: https://adanfr.com
+- Résumé (PDF): https://adanfr.com/Adan_Flores_resume.pdf
+- LinkedIn: https://www.linkedin.com/in/adanfr/
+- X (Twitter): https://x.com/adanfloresMX
+- GitHub: https://github.com/afr2903
+- Google Scholar: https://scholar.google.com/citations?user=XjUs1owAAAAJ&hl=en
