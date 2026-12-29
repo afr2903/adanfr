@@ -9,7 +9,7 @@ export default function AboutSection() {
         </div>
 
         <div className="flex flex-col md:flex-row gap-12 items-start">
-          <div className="md:w-1/3 flex justify-center">
+          <div className="w-full md:w-1/3 flex justify-center">
             <div className="relative w-64 h-64 rounded-lg overflow-hidden">
               <Image src="/images/headshot.jpg" alt="Adán Flores" fill className="object-cover" />
             </div>
@@ -22,7 +22,7 @@ export default function AboutSection() {
 
             <div className="space-y-4 text-gray-700">
               <p>
-                The summer after fifth grade, I built my first sumo robot at a camp in San Luis Potosí.
+                The summer after fifth grade, I built my first sumo robot at robotics camp.
                 Since then, I’ve worked on robots that play soccer, help around the house and, lately, fold laundry.
               </p>
               <p>
