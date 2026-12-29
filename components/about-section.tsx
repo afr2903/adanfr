@@ -23,11 +23,29 @@ export default function AboutSection() {
             <div className="space-y-4 text-gray-700">
               <p>
                 The summer after fifth grade, I built my first sumo robot at robotics camp.
-                Since then, I’ve worked on robots that play soccer, help around the house and, lately, fold laundry.
+                Since then, I’ve worked on robots that play soccer, help around the house, and lately, fold laundry.
               </p>
               <p>
-                At <a className="text-primary hover:underline" href="https://www.pi.website/">Physical Intelligence</a>,
-                I work on robot reliability and how hardware and software relate to the performance of learned policies.
+                At{" "}
+                <a
+                  className="text-primary hover:underline"
+                  href="https://www.pi.website/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Physical Intelligence (π)
+                </a>
+                , I work on robot reliability, studying how hardware and software affect the performance of learned
+                policies. Most recently, I contributed to{" "}
+                <a
+                  className="text-primary hover:underline"
+                  href="https://www.pi.website/blog/pi1"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  π₁
+                </a>
+                .
               </p>
               <p>
                 I’m especially interested in what it would take to make robots useful in places where

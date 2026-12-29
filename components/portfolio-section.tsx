@@ -1,5 +1,6 @@
 "use client"
 
+import type React from "react"
 import { useState } from "react"
 import Image from "next/image"
 import { X, ExternalLink, Github, Youtube, FileText, ChevronLeft, ChevronRight } from "lucide-react"
@@ -7,20 +8,20 @@ import { projects } from "@/data/projects"
 
 export default function PortfolioSection() {
   const [activeFilter, setActiveFilter] = useState("All")
-  const [selectedProject, setSelectedProject] = useState(null)
+  const [selectedProject, setSelectedProject] = useState<(typeof projects)[number] | null>(null)
   const [currentImageIndex, setCurrentImageIndex] = useState(0)
 
   const filteredProjects =
     activeFilter === "All" ? projects : projects.filter((project) => project.category === activeFilter)
 
-  const handleNextImage = (e) => {
+  const handleNextImage = (e: React.MouseEvent) => {
     e.stopPropagation()
     if (selectedProject && selectedProject.details && selectedProject.details.images) {
       setCurrentImageIndex((prev) => (prev + 1) % selectedProject.details.images.length)
     }
   }
 
-  const handlePrevImage = (e) => {
+  const handlePrevImage = (e: React.MouseEvent) => {
     e.stopPropagation()
     if (selectedProject && selectedProject.details && selectedProject.details.images) {
       setCurrentImageIndex((prev) => (prev === 0 ? selectedProject.details.images.length - 1 : prev - 1))
@@ -72,7 +73,9 @@ export default function PortfolioSection() {
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-80"></div>
                 <div className="absolute bottom-0 left-0 right-0 p-6">
                   <h3 className="text-xl font-bold mb-1">{project.title}</h3>
-                  <p className="text-white/70 text-sm">{project.category}</p>
+                  <p className="text-white/70 text-sm">
+                    {project.client} · {project.category}
+                  </p>
                 </div>
                 <div className="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
                   <button className="px-5 py-2 bg-primary rounded-full text-white transform translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300">

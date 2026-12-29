@@ -1,6 +1,6 @@
 "use client"
 
-import { Linkedin, Github, Twitter, ArrowUp } from "lucide-react"
+import { Linkedin, Github, Twitter, GraduationCap, ArrowUp } from "lucide-react"
 
 export default function Footer() {
   const scrollToTop = () => {
@@ -15,9 +15,9 @@ export default function Footer() {
       <div className="container mx-auto px-4">
         <div className="flex flex-col md:flex-row justify-between items-center">
           <div className="mb-6 md:mb-0">
-            <h3 className="text-xl font-bold mb-2">Adán Flores</h3>
+            <h3 className="text-xl font-bold mb-2">Adán Flores Ramírez</h3>
             <p className="text-gray-600 max-w-md">
-              Roboticist at Physical Intelligence.
+              Roboticist at Physical Intelligence (π).
             </p>
           </div>
 
@@ -49,6 +49,15 @@ export default function Footer() {
                 aria-label="X (Twitter)"
               >
                 <Twitter size={20} />
+              </a>
+              <a
+                href="https://scholar.google.com/citations?user=XjUs1owAAAAJ&hl=en"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-gray-600 hover:text-primary transition-colors"
+                aria-label="Google Scholar"
+              >
+                <GraduationCap size={20} />
               </a>
             </div>
 
