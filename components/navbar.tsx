@@ -67,7 +67,7 @@ export default function Navbar() {
         </a>
 
         {/* Desktop Navigation */}
-        <nav className="hidden md:flex items-center gap-8">
+        <nav className="hidden lg:flex items-center gap-8">
           <a
             href="#home"
             onClick={(e) => {
@@ -131,7 +131,7 @@ export default function Navbar() {
         </nav>
 
         {/* Social and Document Icons */}
-        <div className="hidden md:flex items-center gap-4">
+        <div className="hidden lg:flex items-center gap-4">
            <a
             href="https://www.linkedin.com/in/adanfr/"
             target="_blank"
@@ -181,7 +181,7 @@ export default function Navbar() {
 
         {/* Mobile Menu Button */}
         <button
-          className="md:hidden text-white/80 hover:text-white transition-colors"
+          className="lg:hidden text-white/80 hover:text-white transition-colors"
           onClick={() => setIsOpen(!isOpen)}
           aria-label="Toggle menu"
         >
@@ -191,7 +191,7 @@ export default function Navbar() {
 
       {/* Mobile Menu */}
       {isOpen && (
-        <div className="md:hidden absolute top-full left-0 right-0 bg-[#121212]/95 backdrop-blur-md border-t border-white/10 py-4">
+        <div className="lg:hidden absolute top-full left-0 right-0 bg-[#121212]/95 backdrop-blur-md border-t border-white/10 py-4">
           <nav className="container mx-auto px-4 flex flex-col gap-4">
             <a
               href="#home"

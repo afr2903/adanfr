@@ -64,10 +64,10 @@ export default function Footer() {
 
         <div className="mt-8 pt-6 border-t border-gray-200 flex flex-col md:flex-row justify-between items-center">
           <p className="text-gray-600 text-sm mb-4 md:mb-0">
-            Last updated: Dec 17th, 2025
+            Last updated: December 2026
           </p>
 
-          <nav className="flex gap-6">
+          <nav className="flex flex-wrap justify-center gap-x-6 gap-y-2">
             <a
               href="#home"
               onClick={(e) => {
